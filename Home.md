@@ -1,10 +1,14 @@
 # SAAS-Google-Cloud-Vision-API
 
-- [GAE APP URL]()
-- [APP Running](https://github.com/singhpayalcsu/SaaS-Google-Cloud-Vision-API/wiki#app-running)
+
+
 
 ## URL: [https://crafty-chiller-310323.uc.r.appspot.com/](https://crafty-chiller-310323.uc.r.appspot.com/)
-
+- [APP Running](https://github.com/singhpayalcsu/SaaS-Google-Cloud-Vision-API/wiki#app-running)
+- [Explanation](https://github.com/singhpayalcsu/SaaS-Google-Cloud-Vision-API/wiki#explanation)
+- [Cloud Setup](https://github.com/singhpayalcsu/SaaS-Google-Cloud-Vision-API/wiki#creating-cloud-set-up)
+- [Eclipse Project Setup and API Details](https://github.com/singhpayalcsu/SaaS-Google-Cloud-Vision-API/wiki#ecllipse-setup--project-explannation)
+- [state of system](https://github.com/singhpayalcsu/SaaS-Google-Cloud-Vision-API/wiki#state-of-system---this-application-runs-properly-and-able-to-detect-images)
 
 
 
